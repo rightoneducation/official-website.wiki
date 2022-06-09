@@ -20,7 +20,7 @@ progress.
 i. Go into the main branch by running the command "git checkout main"  
 ii. Pull changes made to the main branch by running "git pull main"  
 iii. Go back into the branch where you made changes by running "git checkout [name of your branch]"  
-iv. Run the command "git add -A"
+iv. Run the command "git add -A"  
 v. Commit and add a message by running the command "git commit". Another screen will appear on the terminal.  
 a. Press the "i" key  
 b. Type a commit message describing any changes made/features implemented  
